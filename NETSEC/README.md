@@ -29,7 +29,8 @@ reflection, along with any supporting code, data, and submitted work.
 
 - **Unit 3** — Mid Module Assignment: Security Risk Identification and
   Technical Design Analysis (Vulnerability Audit and Assessment: Baseline
-  Analysis and Plan). Weighting: 40%. Word count: 1,000 words.
+  Analysis and Plan). Weighting: 40%. Word count: 1,000 words. **Graded
+  75.75% (Distinction band)**.
 - **Unit 6** — End of Module Assessment: Executive Summary and Reflection
   (Results and an Executive Summary, plus an Individual Reflective
   Piece). Weighting: 60%. Word count: 1,500 words.
@@ -52,9 +53,37 @@ On completion of this module, I should be able to:
 
 ## Highlights
 
-*(to be added as units are completed)*
+**[Unit 3: Security Risk Identification and Technical Design
+Analysis](Unit%203)** — graded 75.75% (Distinction band). A black box
+vulnerability assessment of Supercar Showdown (hack-yourself-first.com),
+treated as a live business to enable genuine regulatory and
+business-impact analysis, surfacing an unauthenticated admin endpoint
+disclosing plaintext credentials and two independently confirmed SQL
+injection points, one of which bypassed authentication entirely.
+
+**[Unit 2: Applying the Cyber Kill Chain to SolarWinds](Unit%202)** —
+an on-the-record correction of an initial MITRE ATT&CK technique
+mapping, verified against MITRE's own SolarWinds Compromise campaign
+page rather than left as a plausible-sounding guess, paired with a
+first-hand MSP-advisory perspective on the breach (including the
+ironic follow-on Kaseya VSA ransomware attack six months later) that a
+purely academic read of the incident wouldn't surface.
+
+**[Unit 6: Executive Summary and Reflection](Unit%206)** — proposes
+adopting continuous, autonomous security operations as a strategic
+recommendation, grounded in real agentic tooling (XBOW, CodeAnt AI,
+Tenable One) rather than speculation, while using curl's 2025-26
+HackerOne bug bounty crisis as a cautionary example of what happens
+when the human audit function is skipped rather than merely optional.
+
+**[Unit 5: Reviewing an Assessment Reporting Template](Unit%205)** — a
+critical review of a PurpleSec sample vulnerability report against the
+NCSC's baseline-for-future-pen-tests standard, identifying its impact-
+framed remediation section as a strength worth borrowing and its
+disconnected, findings-free policy section as a template flaw worth
+fixing.
 
 ## End of Module Assessment
 
-The full EMA (Executive Summary and Reflection) will be documented in
-full in [Unit 6](Unit%206) once complete.
+The full EMA (Executive Summary and Reflection) is documented in full
+in [Unit 6](Unit%206).
