@@ -1,12 +1,8 @@
-# Unit 12: The Great Debate: What Will Be the Most Influential Trend in SRM in the Next Five Years?
+# Unit 12: Future of AI-Based Risk Management
 
 ## Unit Topic
 
-The final unit is a structured debate in which teams each argue for the
-trend they expect to be most influential in security and risk
-management over the next five years, defend that position in
-discussion, and close with a class vote. The unit also holds the End of
-Module Assessment.
+*(To be added, per the Unit 12 overview page)*
 
 ## Learning Outcomes
 
@@ -21,10 +17,8 @@ to be added)*
 
 ## Assessed Component
 
-**End of Module Assessment: e-Portfolio** (including an individual
-reflective piece). Weighting: *(TBC)*. Word count: *(TBC)*.
-
-Full document: *(Link to be added)*
+*(To be confirmed. The End of Module Assessment has two parts, each
+weighted 30%; details to be added)*
 
 ## Reading List
 

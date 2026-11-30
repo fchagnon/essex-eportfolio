@@ -1,12 +1,8 @@
-# Unit 8: Implementing Quantitative Risk Models
+# Unit 8: Threat Modelling with ML and AI
 
 ## Unit Topic
 
-This unit puts quantitative risk modeling into practice, applying Monte
-Carlo simulation, Bayes' theorem, attack trees, and Markov models to
-real problems. It reviews case studies of their use in project
-management and safety estimation, and considers how to choose between
-techniques and how far their results can be trusted.
+*(To be added, per the Unit 8 overview page)*
 
 ## Learning Outcomes
 

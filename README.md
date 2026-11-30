@@ -8,6 +8,7 @@ Each top-level folder corresponds to a module taken during the program. Work wit
 - **[LIC](LIC/)** — Launch Into Computing (Jan 2026 - Apr 2026)
 - **[AOODP](AOODP/)** — Advanced Object-Oriented Design and Programming (Apr 2026 - Jul 2026)
 - **[NETSEC](NETSEC/)** — Network Security (Jul 2026 - Oct 2026)
+- **[SRM](SRM/)** - Security and Risk Management (Oct 2026 - present)
 
 Future modules will be added as new top-level folders as they are undertaken.
 

@@ -1,12 +1,8 @@
-# Unit 4: Application of Threat Modelling and Management Techniques
+# Unit 4: Auditing AI Systems
 
 ## Unit Topic
 
-This unit puts the techniques from Unit 3 into practice, drawing on the
-Threat Modeling Manifesto, the OWASP Threat Model Cookbook, and the
-MITRE ATT&CK knowledge base. It considers where tools such as attack
-trees, STRIDE, DREAD, and CVSS fit, how to select among them for a
-given scenario, and how far their results can be trusted.
+*(To be added, per the Unit 4 overview page)*
 
 ## Learning Outcomes
 

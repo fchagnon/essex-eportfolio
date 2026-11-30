@@ -1,14 +1,8 @@
-# Unit 6: The Practical Implications of Security and Risk Standards
+# Unit 6: The Role of AI in Risk Management
 
 ## Unit Topic
 
-This unit applies security and risk standards to a specific
-organization: deciding which regulations and standards apply, how
-compliance could be verified, and what a business would need to do to
-meet the standards relevant to its industry (for example, the GDPR for
-personal data or PCI DSS for card payments). It draws on GDPR case
-studies and guidance published by the main standards bodies, and closes
-with the submission of the Development Team Project.
+*(To be added, per the Unit 6 overview page)*
 
 ## Learning Outcomes
 
@@ -22,13 +16,17 @@ On completion of this unit, I should be able to:
 
 ## Assessed Component
 
-**Development Team Project: Risk Identification Report** (team
-submission). Weighting: *(TBC)*. Word count: *(TBC)*.
+**Mid-Module Assessment** (due 30 November 2026), in two parts.
 
-Full report: *(Link to be added)*
+**Part A: Group research report.** Weighting: 20%. Word count: 1,000
+words.
 
-*(Summary of the scenario, methodology, my contribution to the team,
-and grade/feedback to be added)*
+*(Summary of the report, my role as group leader, and grade/feedback
+to be added)*
+
+**Part B: Individual report.** Weighting: 20%. Word count: *(TBC)*.
+
+*(Summary and grade/feedback to be added)*
 
 ## Reading List
 

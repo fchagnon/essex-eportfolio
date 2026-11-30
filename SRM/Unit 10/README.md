@@ -1,12 +1,8 @@
-# Unit 10: Practical Applications and Issues in DR Implementations
+# Unit 10: Practical Applications of DR and Introduction to the AI-Based Holistic Framework for CTI Management
 
 ## Unit Topic
 
-This unit covers the practical side of disaster recovery: how RPO and
-RTO values shape a DR solution, typical designs for cold, warm, and hot
-standby and their limitations, the advantages and disadvantages of
-Disaster-Recovery-as-a-Service (DRaaS), and the challenges of vendor
-lock-in, resilience, and network security.
+*(To be added, per the Unit 10 overview page)*
 
 ## Learning Outcomes
 
