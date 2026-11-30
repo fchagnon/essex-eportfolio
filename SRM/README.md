@@ -49,9 +49,16 @@ reflection, along with any supporting code, data, and submitted work.
 - **Unit 6** - Mid-Module Assessment, due 30 November 2026:
   - Part A: Group research report (team submission). Weighting: 20%.
     Word count: 1,000 words.
-  - Part B: Individual report. Weighting: 20%. Word count: *(TBC)*.
-- **End of Module Assessment** - Two parts, due after the holiday
-  break. Weighting: 30% each. Details: *(TBC)*.
+  - Part B: Individual report. Weighting: 20%. Word count: 1,000 words.
+- **End of Module Assessment** - Two individual parts, due after the
+  holiday break (the module ends 25 January 2027). Weighting: 30% each.
+  - A proposal on the use of AI in security. Details: *(TBC)*.
+  - A reflection on my journey through the module, drawing on the
+    collaborative discussions and the team project. Details: *(TBC)*.
+
+This e-portfolio is formative. The tutor confirmed in the Unit 4
+seminar that it isn't formally assessed, but it documents the work
+and provides evidence for the end of module reflection.
 
 ## Module Learning Outcomes
 

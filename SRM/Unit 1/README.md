@@ -69,10 +69,13 @@ between the two settings.
 
 Full post and replies: [collaborative_discussion_1.md](collaborative_discussion_1.md)
 
-**Mid-Module Assessment: team formation.** Teams are formed for the
-Part A group research report due in Unit 6.
-
-*(Team members, team contract, and scenario notes to be added)*
+**Mid-Module Assessment: team formation.** Teams were formed in this
+unit for the Part A group research report due in Unit 6. My group was
+Reem Al Emadi, Oliver Annett, and me, with me as group leader. We
+connected on Telegram and used it for all our communication. We didn't
+draw up a formal team contract. The assignment wasn't modular enough
+to assign specific roles or self-contained pieces, so it came down to
+dividing up the work, which I did as group leader.
 
 ## Reading List
 
