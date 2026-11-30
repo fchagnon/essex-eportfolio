@@ -230,6 +230,22 @@ https://doi.org/10.3390/risks12020019 (seminar preparation;
 
 ## Reflection
 
+**Working with the group.** Each member completed their assigned
+part, and the collaboration that shaped the final report came largely
+from Reem. She was very productive and worked well with others. Her
+professional background in vulnerability management showed in the
+supporting material she brought to Part A, including the FINRA and
+Song, Choi and Kim sources that strengthened our evidence. Her edits
+to cut the draft to 1,000 words kept the original arguments intact,
+and when I proposed cutting the integration proposal from the
+synthesis, she made a good case for keeping it as the core of our
+critical analysis. She also made sure that the whole document, not
+just the citations, followed Harvard formatting, and she did me the
+favor of checking that my Part B followed the same convention, which
+I appreciated. Leading a group where the work couldn't be split into
+self-contained roles meant relying on that kind of initiative, and I'd
+be happy to work with Reem again.
+
 **Taking the group's work into a new sector.** Part B was where the
 group's conclusions got tested. In finance, the two approaches looked
 strong. Banks have the staff, budgets, and regulatory pressure to act
