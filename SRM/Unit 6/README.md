@@ -26,7 +26,8 @@ On completion of this unit, I should be able to:
 ## Formative Assignment
 
 **Seminar.** Originally scheduled for Friday 27 November and postponed
-to Tuesday 1 December 2026. Preparation is the Kalogiannidis et al.
+to Tuesday 1 December 2026, when I was the only student in
+attendance. Preparation was the Kalogiannidis et al.
 (2024) case study of AI in predictive risk assessment for business
 continuity in Greece. The seminar questions, with my prepared answers
 to be recorded here, are:
@@ -129,7 +130,59 @@ supports a weaker claim than its abstract makes, which is itself a
 risk assessment lesson: check the evidence behind a confident
 finding before you build on it.
 
-*(Seminar takeaways to be added after the session)*
+**Seminar takeaways (1 December 2026).** The tutor revisited the risk
+management process through ISO 31000 (principles, framework, and
+process), Deming's Plan-Do-Check-Act cycle, and Hopkin's RASP model
+(architecture, strategy, and protocols), then traced the evolution of
+risk management from classical, siloed practice to the current AI era
+before turning to the case study and examples from each AI category.
+Being the only student made it a two-way discussion, and my
+contributions were:
+
+- **Defining risk management.** ISO 31000's definition (coordinated
+  activities to direct and control an organization with regard to
+  risk) is clear. The hard part is what you do with it, starting with
+  getting an organization to identify its own risk tolerance.
+- **Risk appetite and AI.** Frameworks usually need an experienced
+  practitioner to bring them into practice, and agreeing on a risk
+  appetite is difficult when a leadership team ranges from a CEO who
+  likes to move fast to a CFO who sees every risk as cost. That has a
+  direct implication for AI: we can't train a model to apply a risk
+  decision framework if we can't define that framework ourselves.
+  Humans trusted with a decision have agency, and those who aren't
+  trusted get procedures. Handing decisions to AI means writing the
+  criteria down, which is why I'm cynical about how this is applied to
+  models today.
+- **Where traditional risk management falls down.** It tends to be
+  static. The frameworks have the structure, but organizations rarely
+  revisit their risk posture as fast as the environment changes, for
+  example after economic shifts, political changes, or a sudden round
+  of tariffs.
+- **Evidence for investing in AI.** The strongest case is information
+  volume. If a risk team can't keep up with what it needs to assess,
+  AI is a good fit, but I'd want proof that it produces good summary
+  output to support the decision.
+- **The case study's evidence.** When the tutor presented the
+  predictive maintenance results, I pointed out that they're
+  perceptions, not measurements. They're still useful as a pulse
+  check, and the interesting signal is where opinions split: the
+  equipment lifespan item drew both the most strong disagreement and
+  the most strong agreement, while no one strongly disagreed with
+  being satisfied overall. Respondents seemed to accept AI in
+  predictive maintenance without believing it ticks every box.
+- **Automation versus AI.** Threshold-based maintenance alerts are
+  deterministic automation, which has been called AI for twenty years.
+  Real AI predictive maintenance weighs several factors and reaches a
+  conclusion with a confidence level, and it's a genuine risk decision
+  with two failure modes: a missed failure (false negative) or a
+  technician sent out for nothing (false positive).
+- **Integrating multiple AI technologies.** Each technology is good at
+  some things and poor at others. Analytics learns from history but
+  struggles with novel threats, so something else, often a human, has
+  to cover the gap. Asking whether to use AI for risk management is
+  like asking whether to use transportation to get to work: it depends
+  on the problem you're trying to solve, and an organization with
+  several risk management problems may need several AI use cases.
 
 ## Assessed Component
 
@@ -244,7 +297,9 @@ just the citations, followed Harvard formatting, and she did me the
 favor of checking that my Part B followed the same convention, which
 I appreciated. Leading a group where the work couldn't be split into
 self-contained roles meant relying on that kind of initiative, and I'd
-be happy to work with Reem again.
+be happy to work with Reem again. At the Unit 6 seminar, the tutor mentioned
+complaints from other groups about members not contributing equally.
+I was glad to be able to report that ours had gone well.
 
 **Taking the group's work into a new sector.** Part B was where the
 group's conclusions got tested. In finance, the two approaches looked
@@ -279,4 +334,15 @@ is what makes AI-driven discovery in shared software, like the
 Microsoft and Linux Foundation code Glasswing partners maintain,
 valuable to institutions that could never run it themselves.
 
-*(Seminar reflections to be added after the 1 December session)*
+**The seminar.** The session sharpened a theme that has run through
+the whole module for me. Every time the discussion reached the point
+of handing a decision to AI, it came back to the same prerequisite:
+the organization has to know its own risk criteria first. Risk
+appetite is hard enough to agree on among humans, and a model can
+only apply the criteria it's given. That's why my prepared answers
+and my seminar comments both ended up in the same place. NLP and
+analytics clearly add speed and scale, but whether they add value
+depends on the problem, the data, and human validation of the output.
+The case study reinforced the point from the evidence side: a survey
+of perceptions can show that practitioners are comfortable with AI,
+but it can't show that AI made their risk decisions better.
